@@ -8,7 +8,7 @@
     android:background="@drawable/main"
     >
 
-
+<!--Ajout font -->
     <Button
         android:id="@+id/loginButton"
         android:layout_width="250dp"
