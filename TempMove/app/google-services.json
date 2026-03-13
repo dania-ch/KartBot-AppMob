@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "690039481723",
+    "project_id": "kartbot-p8",
+    "storage_bucket": "kartbot-p8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:690039481723:android:7b9197e7ec7ece8d1cc9de",
+        "android_client_info": {
+          "package_name": "com.example.kartbot"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDBG0eGpUSGBLeimnL3XXbTDS6K3TDe5fE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
